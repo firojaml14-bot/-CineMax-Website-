@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>CineMax — Movies & Web Series</title>
+  <meta name="description" content="Discover movies and TV series on CineMax. Search titles, explore ratings, posters and details.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span>CINE</span><b>MAX</b></a>
+    <nav>
+      <a href="#movies">Movies</a>
+      <a href="#series">TV Shows</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="bot-link" href="https://t.me/CineMax_PlayBot" target="_blank" rel="noopener">Telegram Bot ↗</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR ENTERTAINMENT DESTINATION</p>
+        <h1>Discover your next<br><span>favorite story.</span></h1>
+        <p class="sub">Explore movies and series, check ratings, and find out what to watch next.</p>
+        <form id="search-form" class="search">
+          <input id="search-input" type="search" placeholder="Search movies or TV shows..." aria-label="Search movies or TV shows">
+          <button type="submit">Search</button>
+        </form>
+        <p class="small-note">Search powered by TMDB. CineMax is an independent discovery project.</p>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><span>▶</span><i>CM</i></div>
+    </section>
+
+    <section class="section" id="movies">
+      <div class="section-head">
+        <div><p class="eyebrow">FIND SOMETHING GREAT</p><h2 id="section-title">Trending Movies</h2></div>
+        <span class="pill">DISCOVER</span>
+      </div>
+      <div id="status" class="status">Add your TMDB API key in <code>app.js</code> to load live movie data.</div>
+      <div id="results" class="grid"></div>
+    </section>
+
+    <section class="section" id="series">
+      <div class="section-head"><div><p class="eyebrow">BINGE-WORTHY PICKS</p><h2>Popular TV Shows</h2></div></div>
+      <div id="series-results" class="grid"></div>
+    </section>
+
+    <section class="about" id="about">
+      <div><p class="eyebrow">ABOUT CINEMAX</p><h2>Movies. Series. Stories.</h2></div>
+      <p>CineMax helps you discover entertainment with posters, ratings, and useful title information. Streaming availability depends on your region and the services you subscribe to.</p>
+      <a class="bot-link" href="https://t.me/CineMax_PlayBot" target="_blank" rel="noopener">Explore CineMax on Telegram ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand small-brand" href="#"><span>CINE</span><b>MAX</b></a><p>Movie data and images provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.</p><p>© <span id="year"></span> CineMax</p></footer>
+
+  <dialog id="details-dialog">
+    <button class="close" id="close-dialog" aria-label="Close">×</button>
+    <div id="details-content"></div>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
