@@ -66,3 +66,4 @@ document.addEventListener("click",e=>{const el=e.target.closest(".movie");if(el)
 document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches(".movie")){e.preventDefault();openDetails(e.target.dataset.id,e.target.dataset.type==="mixed"?"movie":e.target.dataset.type);}});
 document.querySelector("#close-dialog").addEventListener("click",()=>dialog.close());
 loadHome();
+console.log("CineMax JavaScript loaded");
