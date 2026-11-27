@@ -1,6 +1,6 @@
 // CineMax frontend. TMDB v3 API key is a public client-side key.
 // For a public GitHub repository, this key will be visible to visitors.
-const TMDB_API_KEY = "PASTE_YOUR_TMDB_V3_API_KEY_HERE";
+const TMDB_API_KEY = "b83ce502e0319bebdc71aba86efb6147";
 const API = "https://api.themoviedb.org/3";
 const IMG = "https://image.tmdb.org/t/p/w500";
 const results = document.querySelector("#results");
